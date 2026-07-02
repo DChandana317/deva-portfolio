@@ -1,0 +1,126 @@
+.experience-card {
+
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+}
+
+.experience-title {
+
+  font-family: "Poppins", sans-serif;
+  font-size: 2rem;
+  color: #1D1D1F;
+
+}
+
+.experience-box {
+
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  padding: 30px;
+  background: #F8F9F5;
+  border: 1px solid #E5E8DF;
+  border-radius: 18px;
+  transition: 0.3s ease;
+
+}
+
+.experience-box:hover {
+
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(85, 107, 47, 0.12);
+
+}
+
+.company-logo-container{
+
+width:70px;
+
+height:70px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+background:#fff;
+
+border:1px solid #E5E8DF;
+
+border-radius:16px;
+
+flex-shrink:0;
+
+}
+
+.company-logo{
+
+width:48px;
+
+height:48px;
+
+object-fit:contain;
+
+}
+
+.experience-content {
+
+  flex: 1;
+
+}
+
+.experience-content h3 {
+
+  font-size: 1.3rem;
+  color: #1D1D1F;
+  margin-bottom: 6px;
+
+}
+
+.company-name{
+
+font-size:1rem;
+
+font-weight:700;
+
+color:#556B2F;
+
+margin-bottom:6px;
+
+}
+
+.experience-duration {
+
+  color: #777;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+
+}
+
+.experience-description {
+
+  color: #555;
+  line-height: 1.9;
+
+}
+
+@media (max-width: 768px) {
+
+  .experience-box {
+
+    flex-direction: column;
+
+  }
+
+.experience-title{
+
+   font-size:1.8rem;
+ 
+   margin-bottom:8px;
+
+}
+
+}

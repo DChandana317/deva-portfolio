@@ -1,0 +1,169 @@
+/* ===========================
+   SKILLS CARD
+=========================== */
+
+.skills-card{
+
+display:flex;
+
+flex-direction:column;
+
+gap:30px;
+
+min-height:450px;
+
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+.skills-title{
+
+font-family:"Poppins",sans-serif;
+
+font-size:2rem;
+
+color:#1D1D1F;
+
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.skills-grid{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:20px;
+
+}
+
+/* ===========================
+   SKILL BOX
+=========================== */
+
+.skill-box{
+
+background:#F8F9F5;
+
+border:1px solid #E5E8DF;
+
+border-radius:18px;
+
+padding:22px;
+
+transition:.3s;
+
+}
+
+.skill-box:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 10px 25px rgba(85,107,47,.10);
+
+}
+
+/* ===========================
+   HEADING
+=========================== */
+
+.skill-box h3{
+
+font-size:1.1rem;
+
+margin-bottom:18px;
+
+color:#556B2F;
+
+}
+
+/* ===========================
+   LIST
+=========================== */
+
+.skill-box ul{
+
+list-style:none;
+
+display:flex;
+
+flex-direction:column;
+
+gap:14px;
+
+}
+
+.skill-box li{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+font-size:.97rem;
+
+color:#444;
+
+font-weight:500;
+
+}
+
+.skill-box svg{
+
+font-size:20px;
+
+color:#556B2F;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+.skills-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.skills-title{
+
+font-size:1.7rem;
+
+}
+
+.skill-box{
+
+padding:18px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.skills-title{
+
+font-size:1.5rem;
+
+}
+
+.skill-box li{
+
+font-size:.9rem;
+
+}
+
+}
